@@ -1,11 +1,11 @@
 import { useDispatch, useSelector } from "react-redux";
 import { Button } from "./Button";
 import { statusFilters } from "../redux/constants";
-import { getStatusFilter } from "../redux/selectors";
+import { selectStatusFilter } from "../redux/selectors";
 import { setStatusFilter } from "../redux/filtersSlice";
 
 export const StatusFilter = () => {
-  const filter = useSelector(getStatusFilter);
+  const filter = useSelector(selectStatusFilter);
   const dispatch = useDispatch()
   const handleFilterChange = (value) => dispatch(setStatusFilter(value));
 

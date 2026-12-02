@@ -1,6 +1,6 @@
 import { useDispatch } from "react-redux"
 import { Button } from "./Button"
-import { addTask } from "../redux/tasksSlice"
+import { addTask } from "../redux/operations"
 
 export const TaskForm = () => {
     const dispatch = useDispatch()

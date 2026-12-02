@@ -1,24 +1,13 @@
 import { useSelector } from "react-redux";
-import { getTasks } from "../redux/selectors";
+import { selectTaskCount } from "../redux/selectors";
 
 export const TaskCounter = () => {
-  const tasks = useSelector(getTasks);
-  const count = tasks.reduce(
-    (acc, task) => {
-      if (task.completed) {
-        acc.completed += 1;
-      } else {
-        acc.active += 1;
-      }
-      return acc;
-    },
-    { active: 0, completed: 0 },
-  );
+  const {active, completed} = useSelector(selectTaskCount)
 
   return (
     <div>
-        <p className="m-0">Active: {count.active}</p>
-        <p className="m-0">Completed: {count.completed}</p>
+        <p className="m-0">Active: {active}</p>
+        <p className="m-0">Completed: {completed}</p>
     </div>
   )
 };

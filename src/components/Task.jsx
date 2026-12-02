@@ -1,6 +1,6 @@
 import { useDispatch } from "react-redux";
 import { MdDelete } from "react-icons/md";
-import { deleteTask, toggleTask } from "../redux/tasksSlice";
+import { deleteTask, toggleTask } from "../redux/operations";
 
 export const Task = ({ task }) => {
   const dispatch = useDispatch();
