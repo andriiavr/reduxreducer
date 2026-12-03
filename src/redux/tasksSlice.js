@@ -95,7 +95,7 @@ const handleDeleteTask = (state, action) => {
 };
 
 const handleToggle = (state, action) => {
-  const id = state.findIndex((i) => i.id === action.payload.id);
+  const id = state.items.findIndex((i) => i.id === action.payload.id);
   state.items.splice(id, 1, action.payload);
 };
 
